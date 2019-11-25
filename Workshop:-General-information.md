@@ -6,15 +6,19 @@
 
 ## Agenda
 * T0 Introduction and expectations (10 min)
-* T1 Workflow of the algorithm (15 min)
-* T2 Data cleaning (45 min)
+* T1 Workflow of the clustering algorithm - paper version (30 min) including explanation for k-means and max-p
+* T2 Explanation of new features and user settings (20 min)
 * Break (10 min)
-* T3 Load distribution, renewable capacity distribution (40 min)
-* T4 Missing features, suggestions for improvements (20 min)
-* T5 Open questions (25 min)
+* T3 Applications on Ghana (40 min)
+* T4 Comparison and discussion of results (20 min)
+* T5 Clustering of transmission lines (15 min)
+* T6 Open questions (10 min)
 
 ## Preparation (participants)
-For an active participation, we recommend that you...
+It would be nice if you could skim through this paper (at least have a look at all the figures):
+https://doi.org/10.1016/j.esr.2019.100362
+
+For an active participation, I recommend that you...
 * install conda, choose a directory where you would like to have the repository and start a command promt there
 * clone the repository on your computer:
 
