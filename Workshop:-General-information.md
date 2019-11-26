@@ -31,7 +31,7 @@ For an active participation, I recommend that you...
 `$ conda env create -f geoclustering.yml`
 
 `$ conda activate geoclustering`
-* download the folder with the examples to be used in the workshop and put it in the same folder as the repository:
+* download the folder with the examples to be used in the workshop and put it in the same folder as the repository (eventually replace an existing one):
 
 https://syncandshare.lrz.de/getlink/fiHYsEHxgJBhM342MJhQKg3E/
 
