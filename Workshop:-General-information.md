@@ -37,7 +37,7 @@ https://syncandshare.lrz.de/getlink/fiHYsEHxgJBhM342MJhQKg3E/
 
 You can test whether everything is fine by going through these steps:
 
-`~\directory-of-my-choice\generate-models> git checkout Example_Ghana`
+`~\directory-of-my-choice\geoclustering> git checkout Example_Ghana`
 
 `$ conda activate geoclustering`
 
